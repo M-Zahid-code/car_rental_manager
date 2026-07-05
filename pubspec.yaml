@@ -1,0 +1,32 @@
+name: car_rental_manager
+description: "A premium, modern Car Rental Fleet Management app built with Flutter and Provider."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management dependency
+  provider: ^6.1.1
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.6
+
+  # Profile photo: pick from gallery/camera, persist path, copy into app storage
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

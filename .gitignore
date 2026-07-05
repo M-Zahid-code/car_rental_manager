@@ -1,0 +1,4 @@
+/build/
+/android/app/build/
+.dart_tool/
+.gradle/
